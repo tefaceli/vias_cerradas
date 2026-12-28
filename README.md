@@ -58,6 +58,7 @@ Cada reporte de `vias`:
 ## Cómo se actualiza
 
 - GitHub Actions (`.github/workflows/mit.yml`) busca el informe en la portada del MIT varias veces al día, desde media mañana. Si no hay uno nuevo, no cambia nada.
+- En los feriados el MIT puede reemplazar el informe por una presentación con otro formato. En ese caso se lee ese PDF y se publican los mismos campos, con `recomendacion` vacía y sin la aclaración sobre las vías que no constan, porque ese documento no la trae.
 - Si el MIT no publica un día, el archivo conserva el último informe, con su fecha de corte.
 - Si la descarga o la lectura fallan, el archivo publicado no se toca.
 

@@ -5,6 +5,8 @@
 # de provincia para saber a qué filas corresponde cada ícono (un ícono puede valer para varias filas).
 # Si la portada no tiene informe nuevo, no cambia nada. Si la descarga o la lectura fallan, no se escribe
 # nada y el script sale con código 1.
+# En los feriados el MIT cambia el informe por una presentación (PPT-Feriado-...pdf) con tablas y el estado
+# escrito en texto. Si la portada no tiene un RVE_*.pdf, se busca ese PDF y se lee aparte (sección 2b).
 # Para probar con un PDF del disco: variable de entorno MIT_PDF=<ruta del PDF>.
 
 import os
@@ -37,6 +39,17 @@ ESTADOS = {
 }
 MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7,
          "agosto": 8, "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
+# El PDF de feriado no trae la región: se usa la misma división del informe normal
+REGIONES = {
+    "ESMERALDAS": "Costa", "MANABÍ": "Costa", "SANTA ELENA": "Costa", "GUAYAS": "Costa", "LOS RÍOS": "Costa",
+    "EL ORO": "Costa", "SANTO DOMINGO DE LOS TSÁCHILAS": "Costa",
+    "CARCHI": "Sierra", "IMBABURA": "Sierra", "PICHINCHA": "Sierra", "COTOPAXI": "Sierra", "TUNGURAHUA": "Sierra",
+    "BOLÍVAR": "Sierra", "CHIMBORAZO": "Sierra", "CAÑAR": "Sierra", "AZUAY": "Sierra", "LOJA": "Sierra",
+    "SUCUMBÍOS": "Amazónica", "NAPO": "Amazónica", "ORELLANA": "Amazónica", "PASTAZA": "Amazónica",
+    "MORONA SANTIAGO": "Amazónica", "ZAMORA CHINCHIPE": "Amazónica", "GALÁPAGOS": "Insular",
+}
+NOTA = "Según el MIT, las vías que no constan en el reporte están habilitadas. Incluye solo la Red Vial Estatal."
+NOTA_FERIADO = "Informe del MIT por el feriado. Incluye solo la Red Vial Estatal."  # ese PDF no habla de las vías que no constan
 DIAS_SIN_INFORME = 2  # si el último informe tiene más días que esto, se avisa (no es error)
 
 ECUADOR = timezone(timedelta(hours=-5))
@@ -59,8 +72,10 @@ if not pdf_local:
         sys.exit(1)
 
 enlaces = re.findall(r'href="(https?://[^"]+/RVE_[^"/]+\.pdf)"', texto_portada, flags=re.IGNORECASE)
+if not enlaces:
+    enlaces = re.findall(r'href="(https?://[^"]+/[^"/]*feriado[^"/]*\.pdf)"', texto_portada, flags=re.IGNORECASE)
 if not pdf_local and not enlaces:
-    print("ERROR: la portada del MIT no tiene enlace a un informe RVE_*.pdf")
+    print("ERROR: la portada del MIT no tiene enlace a un informe RVE_*.pdf ni a un PDF de feriado")
     sys.exit(1)
 url_pdf = enlaces[0] if enlaces else "local:" + os.path.basename(pdf_local)
 print("Informe:", url_pdf)
@@ -104,20 +119,38 @@ if documento.page_count < 2:
 
 errores = []
 avisos = []
+es_feriado = "feriado" in os.path.basename(url_pdf).lower()
 
 # Hora de corte, en la portada: "21 de diciembre / 10:35". El año no viene: es el de hoy,
 # salvo que el mes del corte sea posterior al actual (informe de diciembre leído en enero).
 portada_pdf = unicodedata.normalize("NFKC", documento[0].get_text())
 m = re.search(r"(\d{1,2})\s+de\s+([a-záéíóú]+)\s*/\s*(\d{1,2}):(\d{2})", portada_pdf, flags=re.IGNORECASE)
-if not m:
-    print("ERROR: no se encontró la hora de corte en la portada del PDF")
+# En el PDF de feriado, cada página de vías dice "Corte: 12:50 | 24/12/26"
+cortes_feriado = sorted({datetime(2000 + int(c[4]), int(c[3]), int(c[2]), int(c[0]), int(c[1]), tzinfo=ECUADOR)
+                         for p in documento
+                         for c in re.findall(r"Corte:\s*(\d{1,2}):(\d{2})\s*\|\s*(\d{1,2})/(\d{1,2})/(?:20)?(\d{2})\b", p.get_text())
+                         if es_feriado})
+if not m and not cortes_feriado:
+    print("ERROR: no se encontró la hora de corte en el PDF")
     sys.exit(1)
-mes = MESES.get(m.group(2).lower(), 0)
-if mes == 0:
+if es_feriado and not cortes_feriado:
+    print("ERROR: el PDF de feriado no trae la hora de corte en sus páginas de vías")
+    sys.exit(1)
+mes = 0 if es_feriado else MESES.get(m.group(2).lower(), 0)
+if mes == 0 and not es_feriado:
     print("ERROR: mes desconocido en la hora de corte:", m.group(2))
     sys.exit(1)
-anio = ahora.year - int(mes > ahora.month)
-corte = datetime(anio, mes, int(m.group(1)), int(m.group(3)), int(m.group(4)), tzinfo=ECUADOR)
+if es_feriado:
+    corte = cortes_feriado[0]  # si las páginas no coinciden, el más antiguo
+else:
+    anio = ahora.year - int(mes > ahora.month)
+    corte = datetime(anio, mes, int(m.group(1)), int(m.group(3)), int(m.group(4)), tzinfo=ECUADOR)
+if len(cortes_feriado) > 1:
+    avisos.append("las páginas traen horas de corte distintas: " + ", ".join(c.isoformat() for c in cortes_feriado))
+# La portada puede seguir enlazando un PDF de feriado viejo: nunca reemplaza a un informe más reciente
+if es_feriado and previo.get("corte") and corte < datetime.fromisoformat(previo["corte"]):
+    print("Sin informe nuevo: el PDF de feriado (corte", corte.isoformat(), ") es anterior al publicado (corte", previo["corte"], ")")
+    sys.exit(0)
 print("Corte del informe:", corte.isoformat())
 
 leyenda_total = {}  # huella del ícono -> estado
@@ -125,7 +158,7 @@ vias = []
 region = ""
 provincia = ""
 
-for numero, pagina in enumerate(documento, start=1):
+for numero, pagina in enumerate([] if es_feriado else documento, start=1):
     # Líneas de texto con posición y si van en negrita
     lineas = []
     for bloque in pagina.get_text("dict")["blocks"]:
@@ -279,11 +312,74 @@ for numero, pagina in enumerate(documento, start=1):
                 "pagina": numero,
             })
 
+# ---------- 2b. Lectura del PDF de feriado ----------
+# Cada provincia es una tabla de dos columnas (Vía-km, Situación) con el nombre de la provincia encima.
+# Una celda de Situación puede valer para varias filas: en las filas siguientes viene como None.
+
+for numero, pagina in enumerate(documento if es_feriado else [], start=1):
+    texto_pagina = unicodedata.normalize("NFKC", pagina.get_text())
+    if "Corte:" not in texto_pagina and "Vía-km" not in texto_pagina:
+        continue
+    vias_antes = len(vias)
+    for tabla in pagina.find_tables().tables:
+        x0, y0, x1, y1 = tabla.bbox
+        provincia = pagina.get_textbox(fitz.Rect(x0, y0 - 34, x1, y0 - 1))
+        provincia = " ".join(unicodedata.normalize("NFKC", provincia).split()).upper()
+        region = REGIONES.get(provincia, "")
+        if not region:
+            errores.append(f"pág. {numero}: tabla con provincia desconocida: '{provincia}'")
+        estado = ""
+        for fila in tabla.extract():
+            lineas = [" ".join(l.split()) for l in unicodedata.normalize("NFKC", fila[0] or "").split("\n") if l.strip()]
+            situacion = " ".join(unicodedata.normalize("NFKC", fila[-1] or "").split())
+            if len(fila) != 2 or not lineas:
+                errores.append(f"pág. {numero}: fila que no se pudo leer en {provincia}: {fila}")
+                continue
+            if lineas[0] == "Vía-km":
+                continue
+            if fila[-1] is not None:
+                estado = ESTADOS.get(situacion.upper().rstrip(". "), "")
+            if not estado:
+                errores.append(f"pág. {numero}: estado desconocido en {provincia}: '{situacion}' ({lineas[0]})")
+            cuerpo = " ".join(lineas)
+            m = re.match(r"Vía\s+([A-Z]\d+[A-Z]?(?:\s*/\s*[A-Z]\d+[A-Z]?)*)\s*,?\s*(.*)$", cuerpo)
+            es_nota = lineas[0].startswith("Nota") and len(vias) > vias_antes and vias[-1]["provincia"] == provincia
+            if es_nota:  # la nota es de la vía de la fila anterior
+                campo = "rutas_alternas" if re.search(r"rutas?\s+alternas?", cuerpo, flags=re.IGNORECASE) else "detalle"
+                vias[-1][campo] = (vias[-1][campo] + " " + cuerpo).strip()
+                vias[-1]["texto"] += "\n" + "\n".join(lineas)
+                continue
+            if not m:
+                errores.append(f"pág. {numero}: fila sin código de vía en {provincia}: '{lineas[0]}'")
+                continue
+            codigo_via = m.group(1).strip()
+            resto = m.group(2)
+            m = re.search(r"(Sin\s+)?Rutas?\s+alternas?", resto, flags=re.IGNORECASE)
+            rutas_alternas = resto[m.start():].strip() if m else ""
+            antes = resto[:m.start()].strip() if m else resto.strip()
+            m = re.match(r"(.+?\.)(\s+|$)(.*)$", antes)
+            vias.append({
+                "region": region,
+                "provincia": provincia,
+                "codigo_via": codigo_via,
+                "tramo": m.group(1).strip() if m else antes,
+                "detalle": m.group(3).strip() if m else "",
+                "rutas_alternas": rutas_alternas,
+                "recomendacion": "",
+                "estado": estado,
+                "texto": "\n".join(lineas),
+                "pagina": numero,
+            })
+    # Control: tantas filas como líneas "Vía E..." tiene la página, para no perder una tabla sin darse cuenta
+    esperadas = len(re.findall(r"^\s*Vía\s+[A-Z]\d", texto_pagina, flags=re.MULTILINE))
+    if len(vias) - vias_antes != esperadas or esperadas == 0:
+        errores.append(f"pág. {numero}: se leyeron {len(vias) - vias_antes} vías y el texto de la página tiene {esperadas}")
+
 # ---------- 3. Validación ----------
 
 if not vias:
     errores.append("el PDF no tiene ninguna vía")
-if not leyenda_total:
+if not leyenda_total and not es_feriado:
     errores.append("no se encontró la leyenda de íconos")
 
 for aviso in avisos:
@@ -309,7 +405,7 @@ salida = {
     "url_pdf": url_pdf,
     "corte": corte.isoformat(),
     "actualizado": ahora.isoformat(timespec="seconds"),
-    "nota": "Según el MIT, las vías que no constan en el reporte están habilitadas. Incluye solo la Red Vial Estatal.",
+    "nota": NOTA_FERIADO if es_feriado else NOTA,
     "sha1_pdf": sha1_pdf,
     "resumen": resumen,
     "vias": vias,
