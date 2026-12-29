@@ -1,14 +1,14 @@
 {
  "fuente": "Ministerio de Infraestructura y Tecnología (MIT), Informe de la Red Vial Estatal",
- "url_pdf": "https://www.mit.gob.ec/wp-content/uploads/downloads/2026/12/RVE_LUN28DIC.pdf",
- "corte": "2026-12-28T11:50:00-05:00",
- "actualizado": "2026-12-28T12:11:14-05:00",
+ "url_pdf": "https://www.mit.gob.ec/wp-content/uploads/downloads/2026/12/RVE_MAR29DIC.pdf",
+ "corte": "2026-12-29T10:30:00-05:00",
+ "actualizado": "2026-12-29T11:15:21-05:00",
  "nota": "Según el MIT, las vías que no constan en el reporte están habilitadas. Incluye solo la Red Vial Estatal.",
- "sha1_pdf": "a48b57fe59aee93eb7bc9d75f0f56a4eef884f62",
+ "sha1_pdf": "420de6a80f90d414d5407ea00730982d90e3f325",
  "resumen": {
   "total": 83,
-  "Vía cerrada": 5,
-  "Habilitado un carril": 72,
+  "Vía cerrada": 4,
+  "Habilitado un carril": 73,
   "Paso controlado": 6
  },
  "vias": [
@@ -17,11 +17,11 @@
    "provincia": "SANTA ELENA",
    "codigo_via": "E15",
    "tramo": "Manglaralto - Entronque vía Spondylus.",
-   "detalle": "Deslizamiento en 2 puntos, sector Playa Bruja.",
+   "detalle": "Deslizamiento en 2 puntos, sector Playa Bruja. Deslizamientos, sector comuna Libertador Bolívar.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E15, Manglaralto - Entronque vía Spondylus.\nDeslizamiento en 2 puntos, sector Playa Bruja.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E15, Manglaralto - Entronque vía Spondylus.\nDeslizamiento en 2 puntos, sector Playa Bruja.\nDeslizamientos, sector comuna Libertador Bolívar.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 2
   },
   {
@@ -124,12 +124,12 @@
    "region": "Costa",
    "provincia": "ESMERALDAS",
    "codigo_via": "E15",
-   "tramo": "Sur Atacames - Súa - Same.",
-   "detalle": "Deslaves, sector Limonera y Casa Blanca.",
-   "rutas_alternas": "Rutas alternas: Same - Tonchigue - “Y” del Salto - Chamanga. Esmeraldas - Quininde.",
+   "tramo": "Sur, Atacames - Súa - Same.",
+   "detalle": "Deslaves a lo largo de la vía.",
+   "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E15, Sur Atacames - Súa - Same.\nDeslaves, sector Limonera y Casa Blanca.\nRutas alternas:\nSame - Tonchigue - “Y” del Salto - Chamanga.\nEsmeraldas - Quininde.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E15, Sur, Atacames - Súa - Same.\nDeslaves a lo largo de la vía.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 2
   },
   {
@@ -195,6 +195,18 @@
   {
    "region": "Costa",
    "provincia": "MANABÍ",
+   "codigo_via": "E15",
+   "tramo": "Bahía - San Vicente - Canoa.",
+   "detalle": "Trabajos de limpieza y desalojo de deslaves, sectores: Mercado Central (actual albergue), avenida Malecón, El Tillal, Rancho Rojo, Alcatraz, vía a Briseño - Santa Martha, Francisco Lozano y canal La Pega.",
+   "rutas_alternas": "",
+   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
+   "estado": "Habilitado un carril",
+   "texto": "Vía E15, Bahía - San Vicente - Canoa.\nTrabajos de limpieza y desalojo de deslaves, sectores: Mercado Central (actual\nalbergue), avenida Malecón, El Tillal, Rancho Rojo, Alcatraz, vía a Briseño -\nSanta Martha, Francisco Lozano y canal La Pega.\nCIRCULAR CON PRECAUCIÓN.",
+   "pagina": 3
+  },
+  {
+   "region": "Costa",
+   "provincia": "MANABÍ",
    "codigo_via": "E30",
    "tramo": "Portoviejo - San Plácido - San Sebastián - Pichincha.",
    "detalle": "Tramo: Intersección Portoviejo Rodeo (Sector Zapallo) - Intersección (Portoviejo-Calderón) - Intersección con la E30/Sitio El Desvío (Pichincha) - Pichincha (Límite Provincial Manabí/Guayas). Desplazamiento de talud, km 2,5 lado derecho. Deterioro por fatiga de la capa de rodadura asfáltica, desde el km 35 al km 40 y del km 44 al km 54. Socavación varios puntos, km 37, km 71, km 77. Asentamiento, km 79, km 83, km 85, km 86, km 87 y del km 91 al km 96.",
@@ -250,7 +262,7 @@
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
    "texto": "Vía E382, El Carmen - Pedernales, tramo: Pedernales (García Moreno Calle E) -\nIntersección Vial a La Concordia.\nPérdida de la mesa de la vía, km 75+700, sector Las Canteras.\nSe ejecutan trabajos de reconformación del talud y recuperación de la\nestructura del pavimento.\nCIRCULAR CON PRECAUCIÓN.",
-   "pagina": 3
+   "pagina": 4
   },
   {
    "region": "Costa",
@@ -326,18 +338,6 @@
   },
   {
    "region": "Costa",
-   "provincia": "MANABÍ",
-   "codigo_via": "E15",
-   "tramo": "Bahía - San Vicente - Canoa.",
-   "detalle": "Trabajos de limpieza de deslaves, sectores: Rancho Rojo, Alcatraz y puente Charco.",
-   "rutas_alternas": "",
-   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
-   "estado": "Habilitado un carril",
-   "texto": "Vía E15, Bahía - San Vicente - Canoa.\nTrabajos de limpieza de deslaves, sectores: Rancho Rojo, Alcatraz y puente\nCharco.\nCIRCULAR CON PRECAUCIÓN.",
-   "pagina": 4
-  },
-  {
-   "region": "Costa",
    "provincia": "EL ORO",
    "codigo_via": "E585",
    "tramo": "Vega Rivera - Cerro Azul - Paccha - Zaruma, tramo Buenavista - Atahualpa.",
@@ -370,6 +370,18 @@
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
    "texto": "Vía E25, Arenillas - Las Lajas.\nColapso de alcantarilla, km 26+000.\nCIRCULAR CON PRECAUCIÓN.",
+   "pagina": 5
+  },
+  {
+   "region": "Costa",
+   "provincia": "EL ORO",
+   "codigo_via": "E25",
+   "tramo": "Las Lajas - Puente Puyango, tramo: Intersección (La Victoria/El Paraíso) - Límite Provincial El Oro/ Loja (Puente Puyango).",
+   "detalle": "Asentamiento / Hundimientos permanentes, sector El Tigre, km 34.",
+   "rutas_alternas": "",
+   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
+   "estado": "Habilitado un carril",
+   "texto": "Vía E25, Las Lajas - Puente Puyango, tramo: Intersección (La Victoria/El\nParaíso) - Límite Provincial El Oro/ Loja (Puente Puyango).\nAsentamiento / Hundimientos permanentes, sector El Tigre, km 34.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 5
   },
   {
@@ -473,11 +485,11 @@
    "provincia": "BOLÍVAR",
    "codigo_via": "E491",
    "tramo": "Límite Provincial Bolívar/Los Ríos (El Limón) - Balsapamba.",
-   "detalle": "Por trabajos de limpieza y desalojo de material en la zona.",
-   "rutas_alternas": "Ruta alterna: Guaranda - Echeandía.",
+   "detalle": "Deslizamientos, desde el km 73 al km 76, maquinaria trabaja en la limpieza y desalojo de material.",
+   "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E491, Límite Provincial Bolívar/Los Ríos (El Limón) - Balsapamba.\nPor trabajos de limpieza y desalojo de material en la zona.\nRuta alterna:\nGuaranda - Echeandía.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E491, Límite Provincial Bolívar/Los Ríos (El Limón) - Balsapamba.\nDeslizamientos, desde el km 73 al km 76, maquinaria trabaja en la limpieza y\ndesalojo de material.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 6
   },
   {
@@ -604,18 +616,6 @@
    "region": "Sierra",
    "provincia": "CHIMBORAZO",
    "codigo_via": "E487",
-   "tramo": "Pallatanga - Cumandá.",
-   "detalle": "Deslizamiento de tierra, sectores El Sacramento y Pangor, km 28.",
-   "rutas_alternas": "Rutas alternas: Alausí - Zhud - La Troncal.",
-   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
-   "estado": "Vía cerrada",
-   "texto": "Vía E487, Pallatanga - Cumandá.\nDeslizamiento de tierra, sectores El Sacramento y Pangor, km 28.\nRutas alternas:\nAlausí - Zhud - La Troncal.\nCIRCULAR CON PRECAUCIÓN.",
-   "pagina": 7
-  },
-  {
-   "region": "Sierra",
-   "provincia": "CHIMBORAZO",
-   "codigo_via": "E487",
    "tramo": "Balbanera - Pallatanga - Cumandá.",
    "detalle": "Sector Chaguarpata, km 91. CIRCULAR CON PRECAUCIÓN. Nota: Vía E487, Balbanera - Pallatanga - Cumandá. La circulación vehicular será normal sin restricciones hasta el domingo 03 de enero de 2027. Sin embargo, solicitan circular con precaución en los siguientes sectores, debido a la presencia de material de trabajo y maquinaria. Achín (km 42) Trigoloma (km 54 al km 56) Los Santiagos (km 75 al km 80) Sacramento (km 90) Cruz del Hueso (87)",
    "rutas_alternas": "",
@@ -629,11 +629,11 @@
    "provincia": "AZUAY",
    "codigo_via": "E35",
    "tramo": "Cuenca - Azogues, sector intercambiador de tráfico Monay - IESS.",
-   "detalle": "Por trabajos de pilotaje del Paso Elevado 2, entre el Estribo 1 y la Pila 5, se implementó una modificación temporal en la circulación vehicular para el ingreso al sector Baguanchi, sentido Cuenca - Azogues, por el carril de servicio, lado izquierdo del paso elevado Monay - IESS, manejar con precaución y respetar la señalización implementada.",
+   "detalle": "Ingreso al sector Baguanchi, sentido Cuenca - Azogues, por el carril de servicio, lado izquierdo del paso elevado Monay - IESS, manejar con precaución y respetar la señalización implementada.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Paso controlado",
-   "texto": "Vía E35, Cuenca - Azogues, sector intercambiador de tráfico Monay - IESS.\nPor trabajos de pilotaje del Paso Elevado 2, entre el Estribo 1 y la Pila 5, se\nimplementó una modificación temporal en la circulación vehicular para el ingreso\nal sector Baguanchi, sentido Cuenca - Azogues, por el carril de servicio, lado\nizquierdo del paso elevado Monay - IESS, manejar con precaución y respetar la\nseñalización implementada.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E35, Cuenca - Azogues, sector intercambiador de tráfico Monay - IESS.\nIngreso al sector Baguanchi, sentido Cuenca - Azogues, por el carril de servicio,\nlado izquierdo del paso elevado Monay - IESS, manejar con precaución y respetar\nla señalización implementada.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 7
   },
   {
@@ -658,7 +658,7 @@
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Paso controlado",
    "texto": "Vía E59, Cuenca - Girón - Pasaje.\nTramo: Entrada a Santa Isabel - Límite Provincial El Oro/Azuay.\nPor desprendimiento de material se realizan trabajos de mantenimiento en la\nvía, desde el km 76 al km 105.\nCIRCULAR CON PRECAUCIÓN.",
-   "pagina": 8
+   "pagina": 7
   },
   {
    "region": "Sierra",
@@ -759,13 +759,13 @@
   {
    "region": "Sierra",
    "provincia": "AZUAY",
-   "codigo_via": "E35",
+   "codigo_via": "E68",
    "tramo": "Cuenca - Azogues, sector intercambiador de tráfico Monay - IESS.",
    "detalle": "La calle Cuzco permanecerá cerrada, debido a los trabajos de construcción que se ejecutan en el distribuidor de tráfico Monay-IESS.",
    "rutas_alternas": "Ruta alterna vehículos livianos: Circulación por la calle Guadalajara y continuarán por la avenida 24 de Mayo. Ruta alterna vehículos pesados: Avenida de las Américas.",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Vía cerrada",
-   "texto": "Vía E35, Cuenca - Azogues, sector intercambiador de tráfico Monay - IESS.\nLa calle Cuzco permanecerá cerrada, debido a los trabajos de construcción\nque se ejecutan en el distribuidor de tráfico Monay-IESS.\nRuta alterna vehículos livianos:\nCirculación por la calle Guadalajara y continuarán por la avenida 24 de Mayo.\nRuta alterna vehículos pesados:\nAvenida de las Américas.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E68, Cuenca - Azogues, sector intercambiador de tráfico Monay - IESS.\nLa calle Cuzco permanecerá cerrada, debido a los trabajos de\nconstrucción que se ejecutan en el distribuidor de tráfico Monay-IESS.\nRuta alterna vehículos livianos:\nCirculación por la calle Guadalajara y continuarán por la avenida 24 de Mayo.\nRuta alterna vehículos pesados:\nAvenida de las Américas.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 8
   },
   {
@@ -821,11 +821,11 @@
    "provincia": "LOJA",
    "codigo_via": "E35",
    "tramo": "Loja - Saraguro - Cuenca, tramo: El Tablón - Urdaneta.",
-   "detalle": "Socavación de la calzada, sector Palo Blanco, km 12+400. Socavación y perdida de media vía por colapso de alcantarilla, se ejecutan trabajos de colocación de alcantarilla, construcción de muro tipo escollera para confinamiento y recuperación de 1 carril de la vía, sector El Carboncillo (El Tablón).",
+   "detalle": "Socavación de la calzada, sector Palo Blanco, km 12+400. Socavación y perdida de media vía por colapso de alcantarilla, sector El Carboncillo (El Tablón). Se ejecutan trabajos de colocación de alcantarilla, construcción de muro tipo escollera para confinamiento y recuperación de 1 carril de la vía.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E35, Loja - Saraguro - Cuenca, tramo: El Tablón - Urdaneta.\nSocavación de la calzada, sector Palo Blanco, km 12+400.\nSocavación y perdida de media vía por colapso de alcantarilla, se ejecutan\ntrabajos de colocación de alcantarilla, construcción de muro tipo escollera\npara confinamiento y recuperación de 1 carril de la vía, sector El Carboncillo\n(El Tablón).\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E35, Loja - Saraguro - Cuenca, tramo: El Tablón - Urdaneta.\nSocavación de la calzada, sector Palo Blanco, km 12+400.\nSocavación y perdida de media vía por colapso de alcantarilla, sector El\nCarboncillo (El Tablón). Se ejecutan trabajos de colocación de alcantarilla,\nconstrucción de muro tipo escollera para confinamiento y recuperación de 1\ncarril de la vía.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 9
   },
   {
