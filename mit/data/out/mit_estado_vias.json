@@ -1,13 +1,13 @@
 {
  "fuente": "Ministerio de Infraestructura y Tecnología (MIT), Informe de la Red Vial Estatal",
- "url_pdf": "https://www.mit.gob.ec/wp-content/uploads/downloads/2026/12/RVE_MAR29DIC.pdf",
- "corte": "2026-12-29T10:30:00-05:00",
- "actualizado": "2026-12-29T11:15:21-05:00",
+ "url_pdf": "https://www.mit.gob.ec/wp-content/uploads/downloads/2026/12/RVE_MIE30DIC.pdf",
+ "corte": "2026-12-30T10:30:00-05:00",
+ "actualizado": "2026-12-31T10:45:23-05:00",
  "nota": "Según el MIT, las vías que no constan en el reporte están habilitadas. Incluye solo la Red Vial Estatal.",
- "sha1_pdf": "420de6a80f90d414d5407ea00730982d90e3f325",
+ "sha1_pdf": "bebcc93025bf10b859ae82bd6a8cb9dadb902a3e",
  "resumen": {
-  "total": 83,
-  "Vía cerrada": 4,
+  "total": 84,
+  "Vía cerrada": 5,
   "Habilitado un carril": 73,
   "Paso controlado": 6
  },
@@ -17,11 +17,11 @@
    "provincia": "SANTA ELENA",
    "codigo_via": "E15",
    "tramo": "Manglaralto - Entronque vía Spondylus.",
-   "detalle": "Deslizamiento en 2 puntos, sector Playa Bruja. Deslizamientos, sector comuna Libertador Bolívar.",
+   "detalle": "Deslizamiento en 2 puntos, sector Playa Bruja. Asentamiento de la mesa de la vía, sector comuna Libertador Bolívar.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E15, Manglaralto - Entronque vía Spondylus.\nDeslizamiento en 2 puntos, sector Playa Bruja.\nDeslizamientos, sector comuna Libertador Bolívar.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E15, Manglaralto - Entronque vía Spondylus.\nDeslizamiento en 2 puntos, sector Playa Bruja.\nAsentamiento de la mesa de la vía, sector comuna Libertador Bolívar.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 2
   },
   {
@@ -29,11 +29,11 @@
    "provincia": "SANTA ELENA",
    "codigo_via": "E15",
    "tramo": "Límite Provincial Santa Elena/Manabí - Manglaralto.",
-   "detalle": "Trabajos de limpieza y retiro de lodo, sectores La Entrada y La Rinconada.",
+   "detalle": "Trabajos de limpieza y retiro de lodo, sector La Rinconada.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E15, Límite Provincial Santa Elena/Manabí - Manglaralto.\nTrabajos de limpieza y retiro de lodo, sectores La Entrada y La Rinconada.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E15, Límite Provincial Santa Elena/Manabí - Manglaralto.\nTrabajos de limpieza y retiro de lodo, sector La Rinconada.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 2
   },
   {
@@ -124,12 +124,24 @@
    "region": "Costa",
    "provincia": "ESMERALDAS",
    "codigo_via": "E15",
-   "tramo": "Sur, Atacames - Súa - Same.",
+   "tramo": "Sur, Súa - Same.",
    "detalle": "Deslaves a lo largo de la vía.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E15, Sur, Atacames - Súa - Same.\nDeslaves a lo largo de la vía.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E15, Sur, Súa - Same.\nDeslaves a lo largo de la vía.\nCIRCULAR CON PRECAUCIÓN.",
+   "pagina": 2
+  },
+  {
+   "region": "Costa",
+   "provincia": "ESMERALDAS",
+   "codigo_via": "E15",
+   "tramo": "Sur, Atacames - Súa.",
+   "detalle": "Cerrada por deslaves.",
+   "rutas_alternas": "RUTA ALTERNA: Tonsupa - Paso Lateral - Súa - Same.",
+   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
+   "estado": "Vía cerrada",
+   "texto": "Vía E15, Sur, Atacames - Súa.\nCerrada por deslaves.\nRUTA ALTERNA:\nTonsupa - Paso Lateral - Súa - Same.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 2
   },
   {
@@ -185,11 +197,11 @@
    "provincia": "MANABÍ",
    "codigo_via": "E15",
    "tramo": "San Mateo - San Lorenzo.",
-   "detalle": "Asentamiento de la capa de rodadura asfáltica, sector Liguiqui.",
+   "detalle": "Asentamiento y fisuras en la capa de rodadura asfáltica, sectores Liguiqui y San Mateo.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E15, San Mateo - San Lorenzo.\nAsentamiento de la capa de rodadura asfáltica, sector Liguiqui.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E15, San Mateo - San Lorenzo.\nAsentamiento y fisuras en la capa de rodadura asfáltica, sectores Liguiqui y\nSan Mateo.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 3
   },
   {
@@ -250,7 +262,7 @@
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
    "texto": "Vía E38, Intersección Fin Paso Lateral El Carmen - Flavio Alfaro.\nSocavación de mesa de vía, sector Cabaña del Abuelo, km 83, lado derecho.\nCIRCULAR CON PRECAUCIÓN.",
-   "pagina": 3
+   "pagina": 4
   },
   {
    "region": "Costa",
@@ -269,11 +281,11 @@
    "provincia": "MANABÍ",
    "codigo_via": "E383",
    "tramo": "Bahía (Km 8) - El 20 - La Margarita.",
-   "detalle": "Tramo: Intersección vía Charapotó/Chone/Bahía (km 8) - Cambio de superficie de rodadura. Deslizamientos, km 8, sector puerto Alcívar. Pérdida de talud que afecta media vía, km 16. Socavación mesa de la vía, km 17. Trabajos de estabilización de talud en el Km 19 y km 20, sector La Chipornia. Limpieza de deslizamientos, fisuras en la capa de rodadura asfáltica, km 23, sector Verdum.",
+   "detalle": "Tramo: Intersección vía Charapotó/Chone/Bahía (km 8) - Cambio de superficie de rodadura. Deslizamientos, km 8, sector puerto Alcívar. Pérdida de talud que afecta media vía, km 16. Socavación mesa de la vía, km 17. Deslizamientos y deslaves, Km 19 y km 20, sector La Chipornia. Deslizamientos, fisuras en la capa de rodadura asfáltica, km 23, sector Verdum.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E383, Bahía (Km 8) - El 20 - La Margarita.\nTramo: Intersección vía Charapotó/Chone/Bahía (km 8) - Cambio de\nsuperficie de rodadura.\nDeslizamientos, km 8, sector puerto Alcívar.\nPérdida de talud que afecta media vía, km 16.\nSocavación mesa de la vía, km 17.\nTrabajos de estabilización de talud en el Km 19 y km 20, sector La Chipornia.\nLimpieza de deslizamientos, fisuras en la capa de rodadura asfáltica, km 23,\nsector Verdum.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E383, Bahía (Km 8) - El 20 - La Margarita.\nTramo: Intersección vía Charapotó/Chone/Bahía (km 8) - Cambio de\nsuperficie de rodadura.\nDeslizamientos, km 8, sector puerto Alcívar.\nPérdida de talud que afecta media vía, km 16.\nSocavación mesa de la vía, km 17.\nDeslizamientos y deslaves, Km 19 y km 20, sector La Chipornia.\nDeslizamientos, fisuras en la capa de rodadura asfáltica, km 23, sector\nVerdum.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 4
   },
   {
@@ -346,18 +358,6 @@
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
    "texto": "Vía E585, Vega Rivera - Cerro Azul - Paccha - Zaruma, tramo Buenavista -\nAtahualpa.\nPaso provisional, km 18+600, km 22+000 y km 30+000.\nCIRCULAR CON PRECAUCIÓN.",
-   "pagina": 5
-  },
-  {
-   "region": "Costa",
-   "provincia": "EL ORO",
-   "codigo_via": "E25",
-   "tramo": "Las Lajas - Puente Puyango, tramo: Intersección (La Victoria/El Paraíso) - Límite Provincial El Oro/ Loja (Puente Puyango).",
-   "detalle": "Asentamiento / Hundimientos permanentes, sector El Tigre, km 14.",
-   "rutas_alternas": "",
-   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
-   "estado": "Habilitado un carril",
-   "texto": "Vía E25, Las Lajas - Puente Puyango, tramo: Intersección (La Victoria/El\nParaíso) - Límite Provincial El Oro/ Loja (Puente Puyango).\nAsentamiento / Hundimientos permanentes, sector El Tigre, km 14.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 5
   },
   {
@@ -473,23 +473,11 @@
    "provincia": "BOLÍVAR",
    "codigo_via": "E465",
    "tramo": "Chillanes - Bucay.",
-   "detalle": "Deslizamiento gran magnitud, sector Achín, km 22+500. Trabajos de recuperación de la plataforma de la vía, km 31+000.",
+   "detalle": "Deslizamiento gran magnitud, sector Achín, km 17, km 20 y km 22+500. Trabajos de recuperación de la plataforma de la vía, km 31+000.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E465, Chillanes - Bucay.\nDeslizamiento gran magnitud, sector Achín, km 22+500.\nTrabajos de recuperación de la plataforma de la vía, km 31+000.\nCIRCULAR CON PRECAUCIÓN.",
-   "pagina": 6
-  },
-  {
-   "region": "Sierra",
-   "provincia": "BOLÍVAR",
-   "codigo_via": "E491",
-   "tramo": "Límite Provincial Bolívar/Los Ríos (El Limón) - Balsapamba.",
-   "detalle": "Deslizamientos, desde el km 73 al km 76, maquinaria trabaja en la limpieza y desalojo de material.",
-   "rutas_alternas": "",
-   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
-   "estado": "Habilitado un carril",
-   "texto": "Vía E491, Límite Provincial Bolívar/Los Ríos (El Limón) - Balsapamba.\nDeslizamientos, desde el km 73 al km 76, maquinaria trabaja en la limpieza y\ndesalojo de material.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E465, Chillanes - Bucay.\nDeslizamiento gran magnitud, sector Achín, km 17, km 20 y km 22+500.\nTrabajos de recuperación de la plataforma de la vía, km 31+000.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 6
   },
   {
@@ -513,7 +501,7 @@
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E29, Otavalo - Selva Alegre - Saguangal - Las Golondrinas, tramo Selva\nAlegre - desvío a San José de Minas.\nPérdida parcial de mesa de la vía, sector Inguincho, km 27.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E29, Otavalo - Selva Alegre - Saguangal - Las Golondrinas, tramo Selva\nAlegre - desvío a San José de Minas. Pérdida parcial de mesa de la vía,\nsector Inguincho, km 27.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 6
   },
   {
@@ -573,7 +561,7 @@
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E30, Pilaló - Apahua.\nDeslizamiento de talud inferior con afectación a la calzada, km 84 lado\nderecho.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E30, Pilaló - Apahua. Deslizamiento de talud inferior con afectación a la\ncalzada, km 84 lado derecho.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 7
   },
   {
@@ -585,7 +573,19 @@
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E30, El Tingo - Pilaló.\nDeslizamiento de talud inferior con afectación a la calzada, km 102, lado\nderecho.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E30, El Tingo - Pilaló. Deslizamiento de talud inferior con afectación a la\ncalzada, km 102, lado derecho.\nCIRCULAR CON PRECAUCIÓN.",
+   "pagina": 7
+  },
+  {
+   "region": "Sierra",
+   "provincia": "COTOPAXI",
+   "codigo_via": "E30",
+   "tramo": "Pujilí - La Maná, sector Curva de Macuchi.",
+   "detalle": "Por un aluvión que afectó la calzada.",
+   "rutas_alternas": "",
+   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
+   "estado": "Habilitado un carril",
+   "texto": "Vía E30, Pujilí - La Maná, sector Curva de Macuchi. Por un aluvión que afectó\nla calzada.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 7
   },
   {
@@ -593,11 +593,11 @@
    "provincia": "COTOPAXI",
    "codigo_via": "E30",
    "tramo": "Apahua - Zumbahua.",
-   "detalle": "Trabajos correspondientes a la construcción de la variante definitiva en el km 63, sector Saraugsha.",
-   "rutas_alternas": "",
+   "detalle": "Por trabajos de mantenimiento que ejecutará el MIT en el km 63, sector Saraugsha, en coordinación con la Gobernación de Cotopaxi, GADP Cotopaxi y Policía Nacional, la vía permanecerá cerrada desde las 08:00 a 18:00.",
+   "rutas_alternas": "RUTAS ALTERNAS: Alóag - Santo Domingo. Calacalí - La Independencia. Balbanera - Pallatanga - Cumandá",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
-   "estado": "Habilitado un carril",
-   "texto": "Vía E30, Apahua - Zumbahua.\nTrabajos correspondientes a la construcción de la variante definitiva en el\nkm 63, sector Saraugsha.\nCIRCULAR CON PRECAUCIÓN.",
+   "estado": "Vía cerrada",
+   "texto": "Vía E30, Apahua - Zumbahua.\nPor trabajos de mantenimiento que ejecutará el MIT en el km 63, sector\nSaraugsha, en coordinación con la Gobernación de Cotopaxi, GADP Cotopaxi y\nPolicía Nacional, la vía permanecerá cerrada desde las 08:00 a 18:00.\nRUTAS ALTERNAS:\nAlóag - Santo Domingo.\nCalacalí - La Independencia.\nBalbanera - Pallatanga - Cumandá\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 7
   },
   {
@@ -621,7 +621,7 @@
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Paso controlado",
-   "texto": "Vía E487, Balbanera - Pallatanga - Cumandá.\nSector Chaguarpata, km 91.\nCIRCULAR CON PRECAUCIÓN.\nNota: Vía E487, Balbanera - Pallatanga - Cumandá.\nLa circulación vehicular será normal sin restricciones hasta el domingo 03 de\nenero de 2027.\nSin embargo, solicitan circular con precaución en los siguientes sectores,\ndebido a la presencia de material de trabajo y maquinaria.\nAchín (km 42)\nTrigoloma (km 54 al km 56)\nLos Santiagos (km 75 al km 80)\nSacramento (km 90)\nCruz del Hueso (87)\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E487, Balbanera - Pallatanga - Cumandá.\nSector Chaguarpata, km 91.\nCIRCULAR CON PRECAUCIÓN.\nNota: Vía E487, Balbanera - Pallatanga - Cumandá. La circulación vehicular\nserá normal sin restricciones hasta el domingo 03 de enero de 2027. Sin\nembargo, solicitan circular con precaución en los siguientes sectores, debido\na la presencia de material de trabajo y maquinaria.\nAchín (km 42)\nTrigoloma (km 54 al km 56)\nLos Santiagos (km 75 al km 80)\nSacramento (km 90)\nCruz del Hueso (87)\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 7
   },
   {
@@ -645,7 +645,7 @@
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Paso controlado",
-   "texto": "Vía E582, Cuenca - Molleturo - El Empalme.\nTramo: Molleturo - Sayausí.\nTrabajos de remoción de material desprendido del talud, km 76.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E582, Cuenca - Molleturo - El Empalme. Tramo: Molleturo - Sayausí.\nTrabajos de remoción de material desprendido del talud, km 76.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 7
   },
   {
@@ -653,12 +653,12 @@
    "provincia": "AZUAY",
    "codigo_via": "E59",
    "tramo": "Cuenca - Girón - Pasaje.",
-   "detalle": "Tramo: Entrada a Santa Isabel - Límite Provincial El Oro/Azuay. Por desprendimiento de material se realizan trabajos de mantenimiento en la vía, desde el km 76 al km 105.",
+   "detalle": "Tramo: Entrada a Santa Isabel - Límite Provincial El Oro/Azuay. Por desprendimiento de material se realizan trabajos de mantenimiento en la vía, km 59 y del km 76 al km 105.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Paso controlado",
-   "texto": "Vía E59, Cuenca - Girón - Pasaje.\nTramo: Entrada a Santa Isabel - Límite Provincial El Oro/Azuay.\nPor desprendimiento de material se realizan trabajos de mantenimiento en la\nvía, desde el km 76 al km 105.\nCIRCULAR CON PRECAUCIÓN.",
-   "pagina": 7
+   "texto": "Vía E59, Cuenca - Girón - Pasaje. Tramo: Entrada a Santa Isabel - Límite\nProvincial El Oro/Azuay. Por desprendimiento de material se realizan trabajos\nde mantenimiento en la vía, km 59 y del km 76 al km 105.\nCIRCULAR CON PRECAUCIÓN.",
+   "pagina": 8
   },
   {
    "region": "Sierra",
@@ -896,7 +896,7 @@
    "detalle": "Deslizamientos, sectores Cazharrumi y La Zanja.",
    "rutas_alternas": "Rutas alternas: El Empalme - Macará - Pindal - Celica.",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
-   "estado": "Vía cerrada",
+   "estado": "Habilitado un carril",
    "texto": "Vía E68, Celica - El Empalme.\nDeslizamientos, sectores Cazharrumi y La Zanja.\nRutas alternas:\nEl Empalme - Macará - Pindal - Celica.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 9
   },
@@ -922,6 +922,18 @@
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
    "texto": "Vía E50, El Retorno - Zamora (Límite Urbano).\nAsentamientos de la mesa de la vía, sector El Retorno (Falla del Cura), km\n25+350 al 25+930.\nCIRCULAR CON PRECAUCIÓN.",
+   "pagina": 10
+  },
+  {
+   "region": "Amazónica",
+   "provincia": "ZAMORA CHINCHIPE",
+   "codigo_via": "E50",
+   "tramo": "Límite Provincial Loja / Zamora (El Tiro) - El Tambo.",
+   "detalle": "Derrumbe obstruye carril derecho, sector EL Tiro, km 4+980",
+   "rutas_alternas": "",
+   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
+   "estado": "Habilitado un carril",
+   "texto": "Vía E50, Límite Provincial Loja / Zamora (El Tiro) - El Tambo.\nDerrumbe obstruye carril derecho, sector EL Tiro, km 4+980\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 10
   },
   {
